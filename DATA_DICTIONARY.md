@@ -1,6 +1,6 @@
 # Data Dictionary
 
-This document describes the 19 columns included in the SEC 13F Super Investors Holdings datasets.
+This document describes the 19 columns included in the **SEC 13F: Berkshire & Super Investors 2013–Present** datasets.
 
 ## Column Definitions
 
