@@ -1,4 +1,4 @@
-# SEC 13F: Super Investors Holdings
+# SEC 13F: Berkshire & Super Investors 2013–Present
 
 Explore what leading investors are holding, buying and selling through historical SEC Form 13F disclosures.
 
@@ -10,7 +10,7 @@ This repository provides structured, analysis-ready historical holdings datasets
 |---|---|---:|---|
 | Berkshire Hathaway | 2013 Q3 – 2026 Q3 | 2,500 | CSV |
 
-**[Download Berkshire Hathaway Holdings (CSV)](https://raw.githubusercontent.com/SimaGholami/sec-13f-super-investors-holdings/main/data/Berkshire_Hathaway_13F_Holdings_2013Q3_2026Q3.csv)**
+[Download Berkshire Hathaway Holdings (CSV)](https://github.com/SimaGholami/sec-13f-berkshire-and-super-investors-2013-present/releases/download/v2026.Q3.0/Berkshire_Hathaway_13F_Holdings_2013Q3_2026Q3.csv)
 
 Additional Super Investors datasets are planned for future releases.
 
@@ -49,9 +49,13 @@ For detailed column definitions, see the [Data Dictionary](DATA_DICTIONARY.md).
 - Financial data visualisation
 - Quantitative research and machine learning
 
+## Related Projects
+
+[Berkshire Hathaway Portfolio Analytics](https://github.com/SimaGholami/berkshire-hathaway-portfolio-analytics) — Interactive Power BI dashboard analysing Berkshire Hathaway's historical portfolio holdings, concentration and investment activity.
+
 ## Important Notes
 
-- Holdings are reported quarterly and disclosed within 45 days of quarter-end.
+- Form 13F holdings are reported quarterly, with filings generally due within 45 days of quarter-end.
 - Form 13F disclosures represent reportable holdings rather than an investor's entire portfolio.
 - The dataset includes share-based holdings and excludes options and principal-amount securities.
 - The dataset uses the first Form 13F-HR filing for each investor and reporting quarter, excluding subsequent amendments.
@@ -72,7 +76,8 @@ The published datasets are licensed under the [Creative Commons Attribution 4.0 
 
 If you use this dataset in your research, analysis or projects, please provide appropriate attribution:
 
-Sima Gholami. SEC 13F: Super Investors Holdings. GitHub. https://github.com/SimaGholami/sec-13f-super-investors-holdings
+Sima Gholami. SEC 13F: Berkshire & Super Investors 2013–Present. GitHub.
+https://github.com/SimaGholami/sec-13f-berkshire-and-super-investors-2013-present
 
 ## Author
 
