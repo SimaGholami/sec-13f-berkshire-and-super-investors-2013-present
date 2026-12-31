@@ -24,6 +24,8 @@ Additional Super Investors datasets are planned for future releases.
 | Columns | 19 |
 | File format | CSV (UTF-8) |
 
+For detailed column definitions, see the [Data Dictionary](DATA_DICTIONARY.md).
+
 ## Key Features
 
 - Historical quarterly holdings covering more than 13 years.
